@@ -25,7 +25,7 @@ export async function POST(req: NextRequest) {
   }
   const user = await getUserFromRequest(req);
   if (!user) {
-    return NextResponse.json({ ok: false, error: "Sign in to test an API key." }, { status: 401 });
+    return NextResponse.json({ ok: false, error: "Sign in to test an AI key." }, { status: 401 });
   }
   let body: { apiKey?: string } = {};
   try {
