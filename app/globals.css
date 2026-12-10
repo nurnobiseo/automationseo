@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* AutomationSEO — Dribbble reference look.
+   Violet primary #7C3AED, deep dark-purple sidebar #1E1033,
+   soft lavender hero, white cards, green check pills, Inter. */
+
+body {
+  background: #f7f5fa;
+  color: #17112b;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* Never allow page-level horizontal scroll on phones. `clip` (not hidden)
+ * keeps sticky positioning working. Tables scroll inside their own cards. */
+html, body {
+  overflow-x: clip;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+input, select, textarea {
+  font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #7c3aed;
+  outline-offset: 0;
+  border-color: #7c3aed;
+}
+
+/* Soft lavender hero gradient, like the reference landing page. */
+.hero-gradient {
+  background:
+    radial-gradient(60% 90% at 85% 10%, rgba(139, 92, 246, 0.22) 0%, rgba(139, 92, 246, 0) 60%),
+    radial-gradient(50% 70% at 10% 90%, rgba(124, 58, 237, 0.10) 0%, rgba(124, 58, 237, 0) 60%),
+    linear-gradient(180deg, #f5f3ff 0%, #faf9fc 55%, #f7f5fa 100%);
+}
+
+/* Clean data tables — small gray column labels, light row dividers. */
+table.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+table.data-table th {
+  text-align: left;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #8a8494;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-bottom: 1px solid #edeaf3;
+  background: transparent;
+  white-space: nowrap;
+}
+table.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #f2eef6;
+  vertical-align: top;
+}
+table.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+table.data-table tbody tr:hover td {
+  background: #f8f6fd;
+}
+table.data-table td.num, table.data-table th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
