@@ -146,7 +146,7 @@ export default function IssuesTable({
           disabled={bulkBusy || autoIssues.length === 0}
           className="ml-auto rounded-full bg-primary px-4 py-2 text-[13px] font-semibold text-white hover:bg-primaryDark disabled:opacity-50"
         >
-          {bulkBusy ? "Fixing…” : `Fix All Auto (${autoIssues.length})`}
+          {bulkBusy ? "Fixing..." : `Fix All Auto (${autoIssues.length})`}
         </button>
       </div>
       {bulkMsg && <p className="px-5 pb-3 text-[13px] font-medium text-ink">{bulkMsg}</p>}
